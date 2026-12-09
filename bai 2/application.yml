@@ -1,0 +1,12 @@
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
+        exclude: env,shutdown
+    jmx:
+      exposure:
+        include: health
+  endpoint:
+    shutdown:
+      enabled: false

@@ -1,0 +1,5 @@
+// Merge this dependency into the existing dependencies { } block in build.gradle.
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+    runtimeOnly 'io.micrometer:micrometer-registry-prometheus'
+}
